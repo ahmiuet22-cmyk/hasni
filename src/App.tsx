@@ -177,7 +177,6 @@ export const App: React.FC = () => {
         video={selectedVideo}
         isOpen={Boolean(selectedVideo)}
         onClose={() => setSelectedVideo(null)}
-        onTriggerUpload={dummyUpload}
       />
     </div>
   );

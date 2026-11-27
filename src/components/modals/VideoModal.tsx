@@ -1,19 +1,17 @@
 import React, { useRef } from 'react';
-import { X, Play, Upload, Calendar, Film } from 'lucide-react';
+import { X, Play, Calendar, Film } from 'lucide-react';
 import { VideoMemory } from '../../types';
 
 interface VideoModalProps {
   video: VideoMemory | null;
   isOpen: boolean;
   onClose: () => void;
-  onTriggerUpload: (key: string, title: string) => void;
 }
 
 export const VideoModal: React.FC<VideoModalProps> = ({
   video,
   isOpen,
   onClose,
-  onTriggerUpload,
 }) => {
   const videoRef = useRef<HTMLVideoElement>(null);
 
@@ -38,13 +36,6 @@ export const VideoModal: React.FC<VideoModalProps> = ({
 
           <div className="flex items-center gap-2">
             <button
-              onClick={() => onTriggerUpload(`video_${video.id}`, video.title)}
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-pastel-gold/20 hover:bg-pastel-gold/30 text-pastel-gold text-xs font-semibold transition-all border border-pastel-gold/30"
-            >
-              <Upload className="w-3.5 h-3.5" />
-              <span>Replace Video</span>
-            </button>
-            <button
               onClick={onClose}
               className="p-2 rounded-full text-slate-400 hover:text-white hover:bg-slate-800 transition-colors"
             >
@@ -61,27 +52,20 @@ export const VideoModal: React.FC<VideoModalProps> = ({
               src={video.videoSrc}
               controls
               autoPlay
+              controlsList="nodownload noplaybackrate"
+              disablePictureInPicture
+              onContextMenu={(e) => e.preventDefault()}
               className="w-full h-full object-contain"
             />
           ) : (
             <div className="flex flex-col items-center justify-center p-8 text-center text-white">
-              <div
-                onClick={() => onTriggerUpload(`video_${video.id}`, video.title)}
-                className="w-20 h-20 rounded-full bg-pastel-gold/20 hover:bg-pastel-gold hover:text-slate-950 text-pastel-gold hover:scale-110 flex items-center justify-center cursor-pointer shadow-lg transition-all mb-4 border border-pastel-gold/40"
-              >
+              <div className="w-20 h-20 rounded-full bg-pastel-gold/20 text-pastel-gold flex items-center justify-center shadow-lg mb-4 border border-pastel-gold/40">
                 <Play className="w-9 h-9 fill-current ml-1" />
               </div>
               <h4 className="font-serif text-xl font-semibold mb-2">Video Placeholder for Hasni</h4>
-              <p className="text-xs text-slate-400 max-w-sm mb-4 leading-relaxed">
-                Click "Replace Video" or upload your recorded video memory of Hasni Abbasi.
+              <p className="text-xs text-slate-400 max-w-sm leading-relaxed">
+                Video will be available soon.
               </p>
-              <button
-                onClick={() => onTriggerUpload(`video_${video.id}`, video.title)}
-                className="px-5 py-2.5 rounded-full bg-gradient-to-r from-pastel-gold to-amber-600 text-slate-950 font-bold text-xs shadow-md hover:scale-105 transition-all flex items-center gap-2"
-              >
-                <Upload className="w-4 h-4" />
-                Upload Baby Video (.mp4, .mov, .webm)
-              </button>
             </div>
           )}
         </div>
