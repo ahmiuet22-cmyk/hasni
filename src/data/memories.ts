@@ -19,7 +19,7 @@ export const initialMilestones: Milestone[] = [
     date: "December 2025",
     highlight: "Welcome Home, My Little Prince",
     caption: "Holding you for the first time in the hospital with tears of joy in my eyes. You made me the happiest Mamu in the world.",
-    image: "/assets/photos/hasni-02.jpg",
+    image: "/assets/photos/hasni-38.jpeg",
     aspectRatio: "portrait",
   },
   {
@@ -30,7 +30,7 @@ export const initialMilestones: Milestone[] = [
     date: "January 2026",
     highlight: "That Heart-Melting Grin",
     caption: "When you looked right into my eyes and gave me your first real smile. My heart melted into a million pieces.",
-    image: "/assets/photos/hasni-03.jpg",
+    image: "/assets/photos/hasni-39.jpeg",
     aspectRatio: "portrait",
   },
   {
@@ -41,7 +41,7 @@ export const initialMilestones: Milestone[] = [
     date: "February 2026",
     highlight: "Curious Eyes & Cute Chuckles",
     caption: "Tummy time champion! Looking around with so much curiosity while I held your tiny feet.",
-    image: "/assets/photos/hasni-04.jpg",
+    image: "/assets/photos/hasni-31.jpg",
     aspectRatio: "portrait",
   },
   {
@@ -52,7 +52,7 @@ export const initialMilestones: Milestone[] = [
     date: "March 2026",
     highlight: "Grabbing Fingers & Endless Giggles",
     caption: "Grabbing my fingers tight, pulling my shirt, and laughing out loud at our funny peek-a-boo games.",
-    image: "/assets/photos/hasni-05.jpg",
+    image: "/assets/photos/hasni-27.jpg",
     aspectRatio: "portrait",
   },
   {
@@ -74,7 +74,7 @@ export const initialMilestones: Milestone[] = [
     date: "May 2026",
     highlight: "6 Months of Loving My Nephew",
     caption: "Six wonderful months of being your Mamu! Sitting up proudly and sharing sweet smiles with me.",
-    image: "/assets/photos/hasni-07.jpg",
+    image: "/assets/photos/hasni-28.jpg",
     aspectRatio: "portrait",
   },
   {
@@ -85,7 +85,7 @@ export const initialMilestones: Milestone[] = [
     date: "June 2026",
     highlight: "First Stroller Rides in the Sun",
     caption: "Taking you out for walks, feeling the cool breeze, and watching you point at everything with excitement.",
-    image: "/assets/photos/hasni-08.jpg",
+    image: "/assets/photos/hasni-05.jpg",
     aspectRatio: "portrait",
   },
   {
@@ -96,7 +96,7 @@ export const initialMilestones: Milestone[] = [
     date: "July 2026",
     highlight: "First Two Tiny Pearl Teeth!",
     caption: "A peek of tiny pearl teeth whenever you smile at me. Mischievous, energetic, and utterly adorable.",
-    image: "/assets/photos/hasni-09.jpg",
+    image: "/assets/photos/hasni-22.jpg",
     aspectRatio: "portrait",
   },
   {
@@ -107,7 +107,7 @@ export const initialMilestones: Milestone[] = [
     date: "August 2026",
     highlight: "Speedy Little Racer",
     caption: "Zooming across the carpet as fast as you can, straight into Mamu's open arms for a big hug.",
-    image: "/assets/photos/hasni-10.jpg",
+    image: "/assets/photos/hasni-08.jpg",
     aspectRatio: "portrait",
   },
   {
@@ -118,7 +118,7 @@ export const initialMilestones: Milestone[] = [
     date: "September 2026",
     highlight: "Standing Tall with Mamu",
     caption: "Clapping hands to songs with Mamu and standing tall holding onto my thumbs with pride.",
-    image: "/assets/photos/hasni-11.jpg",
+    image: "/assets/photos/hasni-03.jpg",
     aspectRatio: "portrait",
   },
   {
@@ -129,7 +129,7 @@ export const initialMilestones: Milestone[] = [
     date: "October 2026",
     highlight: "Almost ONE Year Old!",
     caption: "Wobbly little steps holding Mamu's hands, pointing at the stars, and giving sweet wet baby kisses.",
-    image: "/assets/photos/hasni-12.jpg",
+    image: "/assets/photos/hasni-04.jpg",
     aspectRatio: "portrait",
   },
   {
@@ -140,7 +140,7 @@ export const initialMilestones: Milestone[] = [
     date: "28 November 2026",
     highlight: "1 Year of Being the Proudest Mamu",
     caption: "365 days of sunshine and hugs with you. I promise to always protect you, spoil you, and love you forever.",
-    image: "/assets/photos/hasni-13.jpg",
+    image: "/assets/photos/hasni-18.jpg",
     aspectRatio: "portrait",
   },
 ];
