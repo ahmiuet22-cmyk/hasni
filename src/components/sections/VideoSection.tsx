@@ -1,18 +1,16 @@
 import React from 'react';
 import { VideoMemory } from '../../types';
-import { Sparkles, Play, Calendar, Film, Upload } from 'lucide-react';
+import { Sparkles, Play, Calendar, Film } from 'lucide-react';
 import { FluffyCloud, StarSparkle } from '../common/SvgIllustrations';
 
 interface VideoSectionProps {
   videos: VideoMemory[];
   onVideoClick: (video: VideoMemory) => void;
-  onUploadVideo: (key: string, title: string) => void;
 }
 
 export const VideoSection: React.FC<VideoSectionProps> = ({
   videos,
   onVideoClick,
-  onUploadVideo,
 }) => {
   return (
     <section id="videos" className="relative py-24 px-4 md:px-8 bg-gradient-to-b from-[#0B1528] via-[#0F1E38] to-[#070D18] overflow-hidden text-white">
@@ -45,16 +43,14 @@ export const VideoSection: React.FC<VideoSectionProps> = ({
           {videos.map((vid, index) => (
             <div
               key={vid.id}
-              className={`rounded-3xl bg-slate-900/80 p-4 shadow-md hover:shadow-gold-glow border border-pastel-gold/20 hover:border-pastel-gold/50 transition-all duration-300 flex flex-col justify-between group ${
-                index === 0 ? 'lg:col-span-2' : ''
-              }`}
+              className={`rounded-3xl bg-slate-900/80 p-4 shadow-md hover:shadow-gold-glow border border-pastel-gold/20 hover:border-pastel-gold/50 transition-all duration-300 flex flex-col justify-between group ${index === 0 ? 'lg:col-span-2' : ''
+                }`}
             >
               {/* Thumbnail Container */}
               <div
                 onClick={() => onVideoClick(vid)}
-                className={`relative w-full rounded-2xl overflow-hidden bg-slate-950 cursor-pointer border border-pastel-gold/20 ${
-                  index === 0 ? 'aspect-[16/9]' : 'aspect-video'
-                }`}
+                className={`relative w-full rounded-2xl overflow-hidden bg-slate-950 cursor-pointer border border-pastel-gold/20 ${index === 0 ? 'aspect-[16/9]' : 'aspect-video'
+                  }`}
               >
                 {vid.posterSrc ? (
                   <img
@@ -95,16 +91,6 @@ export const VideoSection: React.FC<VideoSectionProps> = ({
                     <h3 className="font-serif text-lg font-bold text-white group-hover:text-pastel-gold transition-colors">
                       {vid.title}
                     </h3>
-                    <button
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        onUploadVideo(`video_${vid.id}`, vid.title);
-                      }}
-                      title="Upload your video file"
-                      className="p-1.5 rounded-full hover:bg-slate-800 text-pastel-gold hover:text-white transition-colors"
-                    >
-                      <Upload className="w-4 h-4" />
-                    </button>
                   </div>
                   <p className="text-xs text-pastel-gold font-medium mb-2">{vid.subtitle}</p>
                   <p className="text-xs text-slate-300 line-clamp-2 leading-relaxed mb-3">

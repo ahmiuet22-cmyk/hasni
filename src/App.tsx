@@ -136,7 +136,6 @@ export const App: React.FC = () => {
       <VideoSection
         videos={videos}
         onVideoClick={(vid) => setSelectedVideo(vid)}
-        onUploadVideo={dummyUpload}
       />
 
       <FamilySection
