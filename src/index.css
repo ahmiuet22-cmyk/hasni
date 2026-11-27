@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  /* Custom subtle scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #070D18;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #DFB15B;
+    border-radius: 9999px;
+    border: 2px solid #070D18;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #F5CE66;
+  }
+}
+
+@layer utilities {
+  .text-shadow-gold {
+    text-shadow: 0 2px 14px rgba(245, 206, 102, 0.4);
+  }
+  .text-shadow-soft {
+    text-shadow: 0 2px 14px rgba(121, 179, 236, 0.35);
+  }
+  .glass-card {
+    background: rgba(15, 28, 52, 0.72);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(245, 206, 102, 0.2);
+  }
+  .glass-card-subtle {
+    background: rgba(11, 21, 40, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(121, 179, 236, 0.2);
+  }
+  .glass-gold {
+    background: rgba(20, 36, 68, 0.85);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(245, 206, 102, 0.35);
+  }
+}
+
+/* Custom background patterns */
+.bg-subtle-stars {
+  background-image: radial-gradient(rgba(245, 206, 102, 0.25) 1px, transparent 1px),
+                    radial-gradient(rgba(121, 179, 236, 0.2) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+}
+
+.scrapbook-border {
+  border: 2px dashed rgba(163, 204, 243, 0.35);
+  box-shadow: inset 0 0 0 4px rgba(11, 21, 40, 0.5);
+}
+
+.stamp-effect {
+  position: relative;
+}
+.stamp-effect::after {
+  content: '';
+  position: absolute;
+  top: -6px;
+  left: -6px;
+  right: -6px;
+  bottom: -6px;
+  border: 1px dashed rgba(223, 177, 91, 0.5);
+  border-radius: inherit;
+  pointer-events: none;
+}
